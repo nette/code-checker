@@ -1,6 +1,9 @@
 Code Checker
 ============
 
+> [!WARNING]
+> Version 3.1 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/code-checker).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/code-checker.svg)](https://packagist.org/packages/nette/code-checker)
 [![Build Status](https://travis-ci.org/nette/code-checker.svg?branch=master)](https://travis-ci.org/nette/code-checker)
 [![Latest Stable Version](https://poser.pugx.org/nette/code-checker/v/stable)](https://github.com/nette/code-checker/releases)
